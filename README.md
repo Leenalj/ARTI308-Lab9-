@@ -144,4 +144,4 @@ jupyter notebook
 * Deploy as a web app
 
 
-Dataset inspired by LendingClub historical data.
+
